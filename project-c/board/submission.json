@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:08:45.783Z",
+  "savedAt": "2026-11-28T08:09:30.407Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -52,6 +52,16 @@
       "id": "c28a6318-b7c2-4992-a2b7-d20116ddb928",
       "title": "US004 (Administrator/Staff)",
       "description": "As a Chef (Administrator/Staff), I want to mark an item as Sold Out instantly, so that students stop ordering food we no longer have.\n\nAcceptance Criteria:\n- [ ] Only kitchen staff can mark items Sold Out\n- [ ] Item becomes unorderable on student phones within 5 seconds\n- [ ] Sold Out items show a \"Sold Out\" label in the menu\n- [ ] I can mark the item available again",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b677a4a7-7d86-4273-a121-b6ba4d9326de",
+      "title": "US005 (Administrator/Staff)",
+      "description": "As Kitchen Staff (Administrator/Staff), I want a kitchen screen that works offline for 10 minutes, so that orders are not lost when the Wi-Fi drops.\n\nAcceptance Criteria:\n- [ ] Screen shows incoming orders as they arrive\n- [ ] During a 10-minute outage, the screen does not crash\n- [ ] Existing orders can still be updated while offline\n- [ ] After reconnecting, changes sync with no lost or duplicate orders",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
