@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:05:29.492Z",
+  "savedAt": "2026-11-28T07:06:18.316Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -22,8 +22,8 @@
     "ambiguity1": "\"We need to reduce the queue\" (Cafeteria Manager) - This is too vague to build because it has no measurable target. It does not say how much the queue should be reduced (for example, from 20 minutes to under 5), how it is measured (waiting time, number of people in line, or time from ordering to pickup), or during which hours it applies (the whole day or only the lunch rush). It also does not say whether in-person ordering stays available. Without a metric, testers cannot verify when the requirement is met.",
     "ambiguity2": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing\" (IT Infrastructure Team) - This is too vague because \"work offline\" is not defined. It does not say which functions must keep working: only showing orders already received, or also accepting new orders, marking items Sold Out, and updating order status. It does not say what happens to orders students place on their phones while the kitchen is offline, or how conflicts are resolved when the connection returns (for example, an item marked Sold Out offline that students kept ordering). \"At least 10 minutes\" also gives no upper limit or expected behavior after that time.",
     "conflictSolution": "Conflict: The Marketing Department wants to send a push notification at 11:30 AM offering a discount on the daily special. The Cafeteria Manager wants to reduce the queue, and the Chef needs to control what the kitchen can handle. 11:30 AM is the start of the lunch rush, so a discount sent at that time will create a sudden surge of orders for one item, lengthening the queue and risking the daily special selling out while students are still ordering.\n\nProposed solution: Keep the promotion but change how it is delivered. Send the notification earlier (for example, 10:45 AM) or let students pre-order the special for a pickup time slot, so the demand is spread out instead of arriving all at once. Limit the offer to a fixed quantity, and when the daily special is marked Sold Out the offer and the notification link are disabled automatically. Make notifications opt-in so students can turn them off. This keeps Marketing's discount, protects the Manager's queue goal, and respects the Chef's capacity.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Reliability & Offline Resilience: The kitchen display system keeps showing and updating existing orders without crashing during an internet outage of at least 10 minutes, and automatically syncs all changes within 1 minute after the connection returns, with no lost or duplicated orders.",
+    "nfr2": "Performance & Data Freshness: When the kitchen marks an item as Sold Out, it disappears from ordering on students' phones within 5 seconds. A new order appears on the kitchen display within 3 seconds of being placed.",
+    "nfr3": "Safety & Usability (Allergen Filtering): When a student selects an allergen filter (for example, \"No Peanuts\"), 100% of menu items containing that allergen are hidden from the menu. The filter is easy to find and works on a mobile screen in a few taps."
   }
 }
