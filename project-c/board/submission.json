@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:04:23.104Z",
+  "savedAt": "2026-11-28T08:07:33.007Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -22,6 +22,16 @@
       "id": "579a7df1-ad28-45b6-b964-fc2c3185b5ec",
       "title": "US001 (Student)",
       "description": "As a Student, I want to order food on my phone while walking from class, so that I spend less time waiting in the cafeteria line.\n\nAcceptance Criteria:\n- [ ] I can browse the menu and add items to a cart\n- [ ] I can place an order and receive a confirmation\n- [ ] The order appears on the kitchen screen\n- [ ] I can see my order status (received, preparing, ready)",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4672fcaf-7970-42b3-aba3-5acd37630da4",
+      "title": "US002 (Student)",
+      "description": "As a Student with allergies, I want to filter the menu by allergen, so that I never see items containing my allergen.\n\nAcceptance Criteria:\n- [ ] Selecting \"No Peanuts\" hides every item containing peanuts\n- [ ] I can select multiple allergens at once\n- [ ] Clearing the filter shows the full menu again\n- [ ] My filter is remembered the next time I open the app",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
