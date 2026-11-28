@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:17:25.163Z",
+  "savedAt": "2026-11-28T07:18:14.291Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -52,6 +52,16 @@
       "id": "efc517f0-f0d0-4c6c-a126-8383a8b1025c",
       "title": "US004 (Administrator/Staff)",
       "description": "As an Advisor (Administrator/Staff), I want to override a prerequisite for a student with special permission, so that exceptions are handled with accountability.\n\nAcceptance Criteria:\n- [ ] Only Advisors can use the override\n- [ ] A written reason is required\n- [ ] After override, student can add the course\n- [ ] Each override is logged (advisor, student, course, reason, time)\n- [ ] Students cannot view or edit the log",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "45ab5b4a-d9ce-46b4-8aa3-57038ab6e08a",
+      "title": "US005 (Student)",
+      "description": "As a Student, I want to plan courses across all 4 years, so that I can build a complete graduation roadmap early.\n\nAcceptance Criteria:\n- [ ] Roadmap has 8 semesters; I can add courses to any\n- [ ] Current/next term: full class cannot be added, shows \"Class Full\"\n- [ ] Future terms: courses added as \"Planned (seats unconfirmed)\"\n- [ ] I only see my own roadmap",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
