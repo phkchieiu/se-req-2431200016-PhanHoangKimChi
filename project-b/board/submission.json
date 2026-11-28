@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:23:16.587Z",
+  "savedAt": "2026-11-28T07:27:01.874Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -22,6 +22,16 @@
       "id": "ba273e29-f8b2-41a8-84dd-4ca64c73c1cf",
       "title": "US001 (Student)",
       "description": "As a Student, I want to register with my university .edu email, so that only people from the university can use this marketplace.\n\nAcceptance Criteria:\n- [ ] A .edu email receives a verification email\n- [ ] Clicking the link activates my account\n- [ ] A non-.edu email is rejected with an error message\n- [ ] Unverified accounts cannot post or chat",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "9f3a9de8-f897-4e1d-b744-b291e5d5b8f9",
+      "title": "US002 (Student)",
+      "description": "As a Student, I want to scan a book's barcode with my phone camera, so that I do not have to type the ISBN and title when selling.\n\nAcceptance Criteria:\n- [ ] I can scan a barcode with the camera when creating a listing\n- [ ] A successful scan auto-fills ISBN and title\n- [ ] If the scan fails, an error shows and I can type manually\n- [ ] I can edit auto-filled details before publishing",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
