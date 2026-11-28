@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:58:42.581Z",
+  "savedAt": "2026-11-28T07:23:16.587Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -17,13 +17,24 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "ba273e29-f8b2-41a8-84dd-4ca64c73c1cf",
+      "title": "US001 (Student)",
+      "description": "As a Student, I want to register with my university .edu email, so that only people from the university can use this marketplace.\n\nAcceptance Criteria:\n- [ ] A .edu email receives a verification email\n- [ ] Clicking the link activates my account\n- [ ] A non-.edu email is rejected with an error message\n- [ ] Unverified accounts cannot post or chat",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
-    "ambiguity1": "\"This needs to be exclusive. Only people with a valid .edu email address can create an account\" (Student Union President) - This is too vague to build because \"valid\" is not defined. It is unclear whether having a .edu domain is enough or the email must be verified through a confirmation link. It does not say whether university-specific domains (e.g., .edu.vn) are accepted, whether alumni or staff are allowed, or what happens to an account after the student graduates. Without these rules, testers cannot verify who should be allowed in and who should be blocked.",
-    "ambiguity2": "\"The app should force users to select a safe zone before they can chat\" (Campus Police) - This is too vague because it does not define who maintains the list of Safe Exchange Zones or how it is updated. It does not say whether the rule applies to every transaction or only to items that need an in-person meetup, nor what happens if no zone is convenient for both parties. It also does not state who selects the zone (buyer, seller, or both) or whether it can be changed later.",
-    "conflictSolution": "Conflict: The University Legal Team states that the university cannot handle money and the app cannot process payments, so students pay each other via Venmo or cash. The Student Union President wants a 2% transaction fee to fund club activities. Collecting a percentage fee requires the system to know and control the transaction amount, which means handling money. The two requirements contradict each other.\n\nProposed solution: Remove the mandatory 2% transaction fee from the app. Instead, add an optional \"Support Student Clubs\" donation prompt: after a transaction is marked complete, the app shows a link to a separate donation page run by the Student Union, outside the app and outside the university's systems. The app only displays the suggestion and never collects or holds money. The Legal Team must review and approve this approach before implementation. This respects the Legal Team's constraint while still giving the Student Union a funding channel.",
-    "nfr1": "Security & Access Control: Only accounts with a verified .edu email (confirmed through a verification link) can log in and post. Passwords are stored encrypted, and unverified accounts cannot access any marketplace features.",
-    "nfr2": "Usability & Performance: Scanning an ISBN barcode auto-fills the book title within 3 seconds for at least 90% of valid ISBNs. The interface must work well on mobile phones.",
-    "nfr3": "Safety: 100% of chats about in-person transactions must be linked to a selected Safe Exchange Zone. The list of zones can only be edited by administrators."
+    "ambiguity1": "\"We need to reduce the queue\" (Cafeteria Manager) - This is too vague to build because it has no measurable target. It does not say how much the queue should be reduced (for example, from 20 minutes to under 5), how it is measured (waiting time, number of people in line, or time from ordering to pickup), or during which hours it applies (the whole day or only the lunch rush). It also does not say whether in-person ordering stays available. Without a metric, testers cannot verify when the requirement is met.",
+    "ambiguity2": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing\" (IT Infrastructure Team) - This is too vague because \"work offline\" is not defined. It does not say which functions must keep working: only showing orders already received, or also accepting new orders, marking items Sold Out, and updating order status. It does not say what happens to orders students place on their phones while the kitchen is offline, or how conflicts are resolved when the connection returns (for example, an item marked Sold Out offline that students kept ordering). \"At least 10 minutes\" also gives no upper limit or expected behavior after that time.",
+    "conflictSolution": "Conflict: The Marketing Department wants to send a push notification at 11:30 AM offering a discount on the daily special. The Cafeteria Manager wants to reduce the queue, and the Chef needs to control what the kitchen can handle. 11:30 AM is the start of the lunch rush, so a discount sent at that time will create a sudden surge of orders for one item, lengthening the queue and risking the daily special selling out while students are still ordering.\n\nProposed solution: Keep the promotion but change how it is delivered. Send the notification earlier (for example, 10:45 AM) or let students pre-order the special for a pickup time slot, so the demand is spread out instead of arriving all at once. Limit the offer to a fixed quantity, and when the daily special is marked Sold Out the offer and the notification link are disabled automatically. Make notifications opt-in so students can turn them off. This keeps Marketing's discount, protects the Manager's queue goal, and respects the Chef's capacity.",
+    "nfr1": "Reliability & Offline Resilience: The kitchen display system keeps showing and updating existing orders without crashing during an internet outage of at least 10 minutes, and automatically syncs all changes within 1 minute after the connection returns, with no lost or duplicated orders.",
+    "nfr2": "Performance & Data Freshness: When the kitchen marks an item as Sold Out, it disappears from ordering on students' phones within 5 seconds. A new order appears on the kitchen display within 3 seconds of being placed.",
+    "nfr3": "Safety & Usability (Allergen Filtering): When a student selects an allergen filter (for example, \"No Peanuts\"), 100% of menu items containing that allergen are hidden from the menu. The filter is easy to find and works on a mobile screen in a few taps."
   }
 }
