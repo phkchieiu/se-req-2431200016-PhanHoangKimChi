@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:24:38.809Z",
+  "savedAt": "2026-11-28T06:32:31.535Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"The system needs to stop them from even asking\" (According to Head of Advising) - This is too vague to build because it does not define the mechanism or a success metric. It is unclear whether \"stop\" means blocking enrollment, showing a real-time prerequisite warning, or automatically answering the question (e.g., a chatbot or FAQ). It also does not say what \"asking\" covers (emails, in-app questions, or visiting the office), nor how success is measured (e.g., reduce time spent answering prerequisite emails from 6 hours to under 2 hours per day). Without these, developers and testers cannot verify when the requirement is met.\n",
-    "ambiguity2": "",
+    "ambiguity2": "\"Warn me if I am choosing a class that starts at 8:00 AM\" (from Freshmen).\nThis is too vague because the warning behavior is not specified. It does not say whether the warning is a pop-up, banner, or icon; whether it blocks the action or is only informational; whether it can be dismissed or disabled; or whether the 8:00 AM threshold is fixed or user-configurable (e.g., \"before 9:00 AM\"). It also does not state if the warning appears while dragging, on drop, or in the final roadmap review.\n",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
