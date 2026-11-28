@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:38:53.295Z",
+  "savedAt": "2026-11-28T07:14:02.412Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -17,13 +17,24 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "a706bf22-0501-4e20-a470-d782b057ee25",
+      "title": "US001 (Student)",
+      "description": "As a Student, I want to drag and drop courses into a weekly calendar, so that I can see whether my classes fit without time conflicts.\n\nAcceptance Criteria:\n- [ ] Course can be dragged from catalog onto calendar\n- [ ] Course appears in the correct day/time slot\n- [ ] Overlap shows a highlighted conflict message\n- [ ] Removing a course frees its slot",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
-    "ambiguity1": "\"The system needs to stop them from even asking\" (According to Head of Advising) - This is too vague to build because it does not define the mechanism or a success metric. It is unclear whether \"stop\" means blocking enrollment, showing a real-time prerequisite warning, or automatically answering the question (e.g., a chatbot or FAQ). It also does not say what \"asking\" covers (emails, in-app questions, or visiting the office), nor how success is measured (e.g., reduce time spent answering prerequisite emails from 6 hours to under 2 hours per day). Without these, developers and testers cannot verify when the requirement is met.\n",
-    "ambiguity2": "\"Warn me if I am choosing a class that starts at 8:00 AM\" (from Freshmen).\nThis is too vague because the warning behavior is not specified. It does not say whether the warning is a pop-up, banner, or icon; whether it blocks the action or is only informational; whether it can be dismissed or disabled; or whether the 8:00 AM threshold is fixed or user-configurable (e.g., \"before 9:00 AM\"). It also does not state if the warning appears while dragging, on drop, or in the final roadmap review.\n",
-    "conflictSolution": "Conflict: The Registrar says a student must not add a full class to their roadmap (requires live enrollment data). The Head of Advising wants students to plan 4 years ahead, when future seat availability is unknown. These conflict because a \"full class\" rule cannot be applied to semesters whose enrollment data does not yet exist.\nProposed solution: Apply the seat-availability check only to the current and next registration term, where live data exists. For future terms, allow students to add courses to the roadmap as \"Planned (seats unconfirmed)\", without blocking. When a term's registration opens, the system re-checks the roadmap, flags any courses that are full, and notifies the student with alternative sections. This satisfies the Registrar (no full classes in confirmed plans) and the Advising Head (4-year planning).\n",
-    "nfr1": "Security & Privacy: A student can only view their own schedule and roadmap; access to other students' data is denied at the server level (role-based access control). All student data is encrypted in transit and at rest.\n",
-    "nfr2": "Performance & Data Accuracy: Course seat availability is synchronized with the live registrar database with a delay of no more than 1 minute. Drag-and-drop schedule updates and conflict checks respond in under 2 seconds.\n",
-    "nfr3": "Auditability: Every manual prerequisite override is logged with advisor ID, student ID, course, timestamp, and reason. Logs are immutable and retrievable for audit.\n"
+    "ambiguity1": "\"We need to reduce the queue\" (Cafeteria Manager) - This is too vague to build because it has no measurable target. It does not say how much the queue should be reduced (for example, from 20 minutes to under 5), how it is measured (waiting time, number of people in line, or time from ordering to pickup), or during which hours it applies (the whole day or only the lunch rush). It also does not say whether in-person ordering stays available. Without a metric, testers cannot verify when the requirement is met.",
+    "ambiguity2": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing\" (IT Infrastructure Team) - This is too vague because \"work offline\" is not defined. It does not say which functions must keep working: only showing orders already received, or also accepting new orders, marking items Sold Out, and updating order status. It does not say what happens to orders students place on their phones while the kitchen is offline, or how conflicts are resolved when the connection returns (for example, an item marked Sold Out offline that students kept ordering). \"At least 10 minutes\" also gives no upper limit or expected behavior after that time.",
+    "conflictSolution": "Conflict: The Marketing Department wants to send a push notification at 11:30 AM offering a discount on the daily special. The Cafeteria Manager wants to reduce the queue, and the Chef needs to control what the kitchen can handle. 11:30 AM is the start of the lunch rush, so a discount sent at that time will create a sudden surge of orders for one item, lengthening the queue and risking the daily special selling out while students are still ordering.\n\nProposed solution: Keep the promotion but change how it is delivered. Send the notification earlier (for example, 10:45 AM) or let students pre-order the special for a pickup time slot, so the demand is spread out instead of arriving all at once. Limit the offer to a fixed quantity, and when the daily special is marked Sold Out the offer and the notification link are disabled automatically. Make notifications opt-in so students can turn them off. This keeps Marketing's discount, protects the Manager's queue goal, and respects the Chef's capacity.",
+    "nfr1": "Reliability & Offline Resilience: The kitchen display system keeps showing and updating existing orders without crashing during an internet outage of at least 10 minutes, and automatically syncs all changes within 1 minute after the connection returns, with no lost or duplicated orders.",
+    "nfr2": "Performance & Data Freshness: When the kitchen marks an item as Sold Out, it disappears from ordering on students' phones within 5 seconds. A new order appears on the kitchen display within 3 seconds of being placed.",
+    "nfr3": "Safety & Usability (Allergen Filtering): When a student selects an allergen filter (for example, \"No Peanuts\"), 100% of menu items containing that allergen are hidden from the menu. The filter is easy to find and works on a mobile screen in a few taps."
   }
 }
