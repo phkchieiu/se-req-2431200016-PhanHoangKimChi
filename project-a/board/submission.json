@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:35:05.151Z",
+  "savedAt": "2026-11-28T06:38:53.295Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -22,8 +22,8 @@
     "ambiguity1": "\"The system needs to stop them from even asking\" (According to Head of Advising) - This is too vague to build because it does not define the mechanism or a success metric. It is unclear whether \"stop\" means blocking enrollment, showing a real-time prerequisite warning, or automatically answering the question (e.g., a chatbot or FAQ). It also does not say what \"asking\" covers (emails, in-app questions, or visiting the office), nor how success is measured (e.g., reduce time spent answering prerequisite emails from 6 hours to under 2 hours per day). Without these, developers and testers cannot verify when the requirement is met.\n",
     "ambiguity2": "\"Warn me if I am choosing a class that starts at 8:00 AM\" (from Freshmen).\nThis is too vague because the warning behavior is not specified. It does not say whether the warning is a pop-up, banner, or icon; whether it blocks the action or is only informational; whether it can be dismissed or disabled; or whether the 8:00 AM threshold is fixed or user-configurable (e.g., \"before 9:00 AM\"). It also does not state if the warning appears while dragging, on drop, or in the final roadmap review.\n",
     "conflictSolution": "Conflict: The Registrar says a student must not add a full class to their roadmap (requires live enrollment data). The Head of Advising wants students to plan 4 years ahead, when future seat availability is unknown. These conflict because a \"full class\" rule cannot be applied to semesters whose enrollment data does not yet exist.\nProposed solution: Apply the seat-availability check only to the current and next registration term, where live data exists. For future terms, allow students to add courses to the roadmap as \"Planned (seats unconfirmed)\", without blocking. When a term's registration opens, the system re-checks the roadmap, flags any courses that are full, and notifies the student with alternative sections. This satisfies the Registrar (no full classes in confirmed plans) and the Advising Head (4-year planning).\n",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security & Privacy: A student can only view their own schedule and roadmap; access to other students' data is denied at the server level (role-based access control). All student data is encrypted in transit and at rest.\n",
+    "nfr2": "Performance & Data Accuracy: Course seat availability is synchronized with the live registrar database with a delay of no more than 1 minute. Drag-and-drop schedule updates and conflict checks respond in under 2 seconds.\n",
+    "nfr3": "Auditability: Every manual prerequisite override is logged with advisor ID, student ID, course, timestamp, and reason. Logs are immutable and retrievable for audit.\n"
   }
 }
