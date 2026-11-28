@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:06:18.316Z",
+  "savedAt": "2026-11-28T08:04:23.104Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "579a7df1-ad28-45b6-b964-fc2c3185b5ec",
+      "title": "US001 (Student)",
+      "description": "As a Student, I want to order food on my phone while walking from class, so that I spend less time waiting in the cafeteria line.\n\nAcceptance Criteria:\n- [ ] I can browse the menu and add items to a cart\n- [ ] I can place an order and receive a confirmation\n- [ ] The order appears on the kitchen screen\n- [ ] I can see my order status (received, preparing, ready)",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"We need to reduce the queue\" (Cafeteria Manager) - This is too vague to build because it has no measurable target. It does not say how much the queue should be reduced (for example, from 20 minutes to under 5), how it is measured (waiting time, number of people in line, or time from ordering to pickup), or during which hours it applies (the whole day or only the lunch rush). It also does not say whether in-person ordering stays available. Without a metric, testers cannot verify when the requirement is met.",
     "ambiguity2": "\"The kitchen display system needs to be able to work offline for at least 10 minutes without crashing\" (IT Infrastructure Team) - This is too vague because \"work offline\" is not defined. It does not say which functions must keep working: only showing orders already received, or also accepting new orders, marking items Sold Out, and updating order status. It does not say what happens to orders students place on their phones while the kitchen is offline, or how conflicts are resolved when the connection returns (for example, an item marked Sold Out offline that students kept ordering). \"At least 10 minutes\" also gives no upper limit or expected behavior after that time.",
