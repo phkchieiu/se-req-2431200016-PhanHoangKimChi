@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:53:27.749Z",
+  "savedAt": "2026-11-28T06:54:35.789Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"This needs to be exclusive. Only people with a valid .edu email address can create an account\" (Student Union President) - This is too vague to build because \"valid\" is not defined. It is unclear whether having a .edu domain is enough or the email must be verified through a confirmation link. It does not say whether university-specific domains (e.g., .edu.vn) are accepted, whether alumni or staff are allowed, or what happens to an account after the student graduates. Without these rules, testers cannot verify who should be allowed in and who should be blocked.",
-    "ambiguity2": "",
+    "ambiguity2": "\"The app should force users to select a safe zone before they can chat\" (Campus Police) - This is too vague because it does not define who maintains the list of Safe Exchange Zones or how it is updated. It does not say whether the rule applies to every transaction or only to items that need an in-person meetup, nor what happens if no zone is convenient for both parties. It also does not state who selects the zone (buyer, seller, or both) or whether it can be changed later.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
