@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:03:08.629Z",
+  "groups": [
+    {
+      "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "d42bbe19-691a-4f17-99f6-12d027c1519a",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "\"We need to reduce the queue\" (Cafeteria Manager) - This is too vague to build because it has no measurable target. It does not say how much the queue should be reduced (for example, from 20 minutes to under 5), how it is measured (waiting time, number of people in line, or time from ordering to pickup), or during which hours it applies (the whole day or only the lunch rush). It also does not say whether in-person ordering stays available. Without a metric, testers cannot verify when the requirement is met.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
