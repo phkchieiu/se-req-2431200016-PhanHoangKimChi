@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:07:33.007Z",
+  "savedAt": "2026-11-28T08:08:09.759Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -32,6 +32,16 @@
       "id": "4672fcaf-7970-42b3-aba3-5acd37630da4",
       "title": "US002 (Student)",
       "description": "As a Student with allergies, I want to filter the menu by allergen, so that I never see items containing my allergen.\n\nAcceptance Criteria:\n- [ ] Selecting \"No Peanuts\" hides every item containing peanuts\n- [ ] I can select multiple allergens at once\n- [ ] Clearing the filter shows the full menu again\n- [ ] My filter is remembered the next time I open the app",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "f0cb1152-7c19-4129-9124-785a60051029",
+      "title": "US003 (Student)",
+      "description": "As a Student, I want to receive an optional notification about the daily special discount, so that I can save money on lunch.\n\nAcceptance Criteria:\n- [ ] Notifications are sent only to students who opted in\n- [ ] I can turn notifications off in settings\n- [ ] The notification links to the daily special\n- [ ] If the special is sold out, the offer is disabled",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
