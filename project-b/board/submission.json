@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:55:34.933Z",
+  "savedAt": "2026-11-28T06:58:42.581Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -22,8 +22,8 @@
     "ambiguity1": "\"This needs to be exclusive. Only people with a valid .edu email address can create an account\" (Student Union President) - This is too vague to build because \"valid\" is not defined. It is unclear whether having a .edu domain is enough or the email must be verified through a confirmation link. It does not say whether university-specific domains (e.g., .edu.vn) are accepted, whether alumni or staff are allowed, or what happens to an account after the student graduates. Without these rules, testers cannot verify who should be allowed in and who should be blocked.",
     "ambiguity2": "\"The app should force users to select a safe zone before they can chat\" (Campus Police) - This is too vague because it does not define who maintains the list of Safe Exchange Zones or how it is updated. It does not say whether the rule applies to every transaction or only to items that need an in-person meetup, nor what happens if no zone is convenient for both parties. It also does not state who selects the zone (buyer, seller, or both) or whether it can be changed later.",
     "conflictSolution": "Conflict: The University Legal Team states that the university cannot handle money and the app cannot process payments, so students pay each other via Venmo or cash. The Student Union President wants a 2% transaction fee to fund club activities. Collecting a percentage fee requires the system to know and control the transaction amount, which means handling money. The two requirements contradict each other.\n\nProposed solution: Remove the mandatory 2% transaction fee from the app. Instead, add an optional \"Support Student Clubs\" donation prompt: after a transaction is marked complete, the app shows a link to a separate donation page run by the Student Union, outside the app and outside the university's systems. The app only displays the suggestion and never collects or holds money. The Legal Team must review and approve this approach before implementation. This respects the Legal Team's constraint while still giving the Student Union a funding channel.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security & Access Control: Only accounts with a verified .edu email (confirmed through a verification link) can log in and post. Passwords are stored encrypted, and unverified accounts cannot access any marketplace features.",
+    "nfr2": "Usability & Performance: Scanning an ISBN barcode auto-fills the book title within 3 seconds for at least 90% of valid ISBNs. The interface must work well on mobile phones.",
+    "nfr3": "Safety: 100% of chats about in-person transactions must be linked to a selected Safe Exchange Zone. The list of zones can only be edited by administrators."
   }
 }
