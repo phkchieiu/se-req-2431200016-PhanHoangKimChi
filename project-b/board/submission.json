@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:27:49.619Z",
+  "savedAt": "2026-11-28T07:29:53.442Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -42,6 +42,16 @@
       "id": "b465727b-97e9-47bc-afd2-d0055efc6a94",
       "title": "US003 (Student)",
       "description": "As a Student, I want to sell an item through an auction, so that I can get a better price than a fixed price.\n\nAcceptance Criteria:\n- [ ] I can choose \"Fixed price\" or \"Auction\" when listing\n- [ ] Auction requires a starting price and end time\n- [ ] A bid must be higher than the current highest bid\n- [ ] When time ends, the highest bidder is notified as winner\n- [ ] The app does not process payment",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "418bad22-ebce-4a3b-ad01-d89f6a507b33",
+      "title": "US004 (Student)",
+      "description": "As a Student, I want to select a Safe Exchange Zone before chatting, so that our item meetup happens in a safe place.\n\nAcceptance Criteria:\n- [ ] A list of Safe Exchange Zones is shown before the chat opens\n- [ ] I cannot send messages until a zone is selected\n- [ ] The selected zone is shown at the top of the chat\n- [ ] Both buyer and seller can see the zone",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
