@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:27:01.874Z",
+  "savedAt": "2026-11-28T07:27:49.619Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -32,6 +32,16 @@
       "id": "9f3a9de8-f897-4e1d-b744-b291e5d5b8f9",
       "title": "US002 (Student)",
       "description": "As a Student, I want to scan a book's barcode with my phone camera, so that I do not have to type the ISBN and title when selling.\n\nAcceptance Criteria:\n- [ ] I can scan a barcode with the camera when creating a listing\n- [ ] A successful scan auto-fills ISBN and title\n- [ ] If the scan fails, an error shows and I can type manually\n- [ ] I can edit auto-filled details before publishing",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b465727b-97e9-47bc-afd2-d0055efc6a94",
+      "title": "US003 (Student)",
+      "description": "As a Student, I want to sell an item through an auction, so that I can get a better price than a fixed price.\n\nAcceptance Criteria:\n- [ ] I can choose \"Fixed price\" or \"Auction\" when listing\n- [ ] Auction requires a starting price and end time\n- [ ] A bid must be higher than the current highest bid\n- [ ] When time ends, the highest bidder is notified as winner\n- [ ] The app does not process payment",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
