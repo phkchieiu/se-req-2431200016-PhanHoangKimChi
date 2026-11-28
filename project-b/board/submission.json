@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:29:53.442Z",
+  "savedAt": "2026-11-28T07:30:42.090Z",
   "groups": [
     {
       "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
@@ -52,6 +52,16 @@
       "id": "418bad22-ebce-4a3b-ad01-d89f6a507b33",
       "title": "US004 (Student)",
       "description": "As a Student, I want to select a Safe Exchange Zone before chatting, so that our item meetup happens in a safe place.\n\nAcceptance Criteria:\n- [ ] A list of Safe Exchange Zones is shown before the chat opens\n- [ ] I cannot send messages until a zone is selected\n- [ ] The selected zone is shown at the top of the chat\n- [ ] Both buyer and seller can see the zone",
+      "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3d6f53d3-ffa3-49b4-9c86-3a52d08483d9",
+      "title": "US005 (Administrator/Staff)",
+      "description": "As an Administrator/Staff, I want to manage the list of Safe Exchange Zones, so that users always choose safe, up-to-date meetup places.\n\nAcceptance Criteria:\n- [ ] Only Administrator/Staff can open the zone management page\n- [ ] I can add, edit, and delete a zone\n- [ ] A new zone appears immediately in the user list\n- [ ] A deleted zone no longer appears in new chats\n- [ ] Students cannot edit the zone list",
       "groupId": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
       "status": "todo",
       "type": "User Story",
