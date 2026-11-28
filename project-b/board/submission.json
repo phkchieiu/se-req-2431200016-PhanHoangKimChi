@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:53:27.749Z",
+  "groups": [
+    {
+      "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "d42bbe19-691a-4f17-99f6-12d027c1519a",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "\"This needs to be exclusive. Only people with a valid .edu email address can create an account\" (Student Union President) - This is too vague to build because \"valid\" is not defined. It is unclear whether having a .edu domain is enough or the email must be verified through a confirmation link. It does not say whether university-specific domains (e.g., .edu.vn) are accepted, whether alumni or staff are allowed, or what happens to an account after the student graduates. Without these rules, testers cannot verify who should be allowed in and who should be blocked.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
