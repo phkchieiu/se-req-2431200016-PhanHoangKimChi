@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:24:38.809Z",
+  "groups": [
+    {
+      "id": "88d6e688-a29b-42f3-bde4-94002d0c7bd5",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "540c6490-e3b1-4d4d-8c54-378dd90ee733",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "d42bbe19-691a-4f17-99f6-12d027c1519a",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "\"The system needs to stop them from even asking\" (According to Head of Advising) - This is too vague to build because it does not define the mechanism or a success metric. It is unclear whether \"stop\" means blocking enrollment, showing a real-time prerequisite warning, or automatically answering the question (e.g., a chatbot or FAQ). It also does not say what \"asking\" covers (emails, in-app questions, or visiting the office), nor how success is measured (e.g., reduce time spent answering prerequisite emails from 6 hours to under 2 hours per day). Without these, developers and testers cannot verify when the requirement is met.\n",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
